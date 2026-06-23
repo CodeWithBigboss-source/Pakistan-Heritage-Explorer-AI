@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  background-color: #F5F1EA;
+  font-family: 'Inter', sans-serif;
+}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  background-color: #F5F1EA;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Prevent the text-selection caret/highlight on UI chrome like buttons,
+   nav, and headings - makes it feel more like an app than a webpage.
+   Actual readable content (history, facts, AI answers) stays selectable. */
+button, nav, h1, h2, h3 {
+  user-select: none;
+}

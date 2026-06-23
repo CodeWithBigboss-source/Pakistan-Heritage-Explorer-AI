@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+backend/venv/
+backend/.env
+backend/*.db
+backend/chroma_db/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Audio generated files
+backend/audio_output/
+
+# OS
+.DS_Store
+Thumbs.db
